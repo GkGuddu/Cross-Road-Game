@@ -1,4 +1,4 @@
-# 🐔 Cross-Road 3D — Web Game
+# Cross-Road 3D — Web Game
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)
 ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-8.16-blue?style=for-the-badge&logo=three.js)
@@ -24,7 +24,7 @@ A modern, responsive **3D endless-runner web game** built with **Next.js (App Ro
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technology | Description |
 | :--- | :--- | :--- |
@@ -66,7 +66,7 @@ Cross Road Game/
 │   │   └── useMapStore.js     # Infinite procedural terrain generator
 │   └── utils/
 │       └── audio.js           # Web Audio API sound FX synthesizer
-├── PORTFOLIO_RESUME.md        # Professional resume bullet points & showcase writeup
+├── README.md                  # showcase writeup
 ├── package.json               # Project dependencies and scripts
 ├── tailwind.config.js         # Tailwind CSS configuration
 └── next.config.mjs            # Next.js configuration
@@ -74,7 +74,7 @@ Cross Road Game/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -103,7 +103,7 @@ Cross Road Game/
 
 ---
 
-## 📦 Production Build
+## Production Build
 
 To build the project for production deployment:
 
@@ -111,12 +111,6 @@ To build the project for production deployment:
 npm run build
 npm run start
 ```
-
----
-
-## 📄 Portfolio & Resume Resource
-
-Check out [`PORTFOLIO_RESUME.md`](PORTFOLIO_RESUME.md) for pre-written **resume bullet points**, **STAR-method interview talking points**, and a comprehensive project showcase description suitable for portfolios and LinkedIn.
 
 ---
 
